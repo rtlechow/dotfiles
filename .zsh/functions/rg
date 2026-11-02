@@ -1,0 +1,5 @@
+if [[ -t 1 ]]; then
+  command rg --max-columns=80 --max-columns-preview "$@"
+else
+  command rg "$@"
+fi
